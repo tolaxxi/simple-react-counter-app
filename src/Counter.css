@@ -1,0 +1,45 @@
+.btns button {
+  background: none;
+  border: 4px solid #fff;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 1rem;
+}
+.btns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.btns .reset {
+  width: 7rem;
+  height: 4rem;
+  border-radius: 40px;
+  margin-inline: 20px;
+}
+
+section {
+  background-color: #06092d;
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 5px solid #ffff;
+  border-radius: 40px;
+  padding: 2rem 1rem;
+}
+.display h1 {
+  color: #fff;
+  font-size: 10rem;
+  margin-bottom: 3rem;
+}
